@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/CMakeFiles/sdl-populate"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/CMakeFiles/sdl-populate.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/CMakeFiles/sdl-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-build.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-download.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-install.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-test.rule"
+		},
+		{
+			"file" : "D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/sdl-populate-prefix/src/sdl-populate-stamp/sdl-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sdl-populate"
+		],
+		"name" : "sdl-populate"
+	}
+}

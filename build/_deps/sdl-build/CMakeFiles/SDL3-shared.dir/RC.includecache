@@ -1,0 +1,12 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+D:/Downloads/ArkanoidGame-main/build/_deps/sdl-src/src/core/windows/version.rc
+winresrc.h
+D:/Downloads/ArkanoidGame-main/build/_deps/sdl-src/src/core/windows/winresrc.h
+

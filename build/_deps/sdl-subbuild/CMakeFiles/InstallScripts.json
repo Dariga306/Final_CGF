@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Downloads/ArkanoidGame-main/build/_deps/sdl-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "../bin/Arkanoid.exe"
+  "../bin/Arkanoid.exe.manifest"
+  "../bin/Arkanoid.pdb"
+  "../lib/libArkanoid.dll.a"
+  "CMakeFiles/Arkanoid.dir/UI.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/UI.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/arkanoid.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/arkanoid.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/ball.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/ball.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/block.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/block.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/dynamicGameObject.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/dynamicGameObject.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/gameObject.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/gameObject.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/inputManager.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/inputManager.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/main.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/main.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/particle.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/particle.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/particleSystem.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/particleSystem.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/physics.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/physics.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/platform.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/platform.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/renderer.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/renderer.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/soundPlayer.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/soundPlayer.cpp.obj.d"
+  "CMakeFiles/Arkanoid.dir/wall.cpp.obj"
+  "CMakeFiles/Arkanoid.dir/wall.cpp.obj.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/Arkanoid.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

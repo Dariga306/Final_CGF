@@ -1,0 +1,15 @@
+D:/Downloads/ArkanoidGame-main/build/CMakeFiles/edit_cache.dir
+D:/Downloads/ArkanoidGame-main/build/CMakeFiles/rebuild_cache.dir
+D:/Downloads/ArkanoidGame-main/build/third_party/CMakeFiles/edit_cache.dir
+D:/Downloads/ArkanoidGame-main/build/third_party/CMakeFiles/rebuild_cache.dir
+D:/Downloads/ArkanoidGame-main/build/_deps/sdl-build/CMakeFiles/SDL3-shared.dir
+D:/Downloads/ArkanoidGame-main/build/_deps/sdl-build/CMakeFiles/SDL3_test.dir
+D:/Downloads/ArkanoidGame-main/build/_deps/sdl-build/CMakeFiles/SDL_uclibc.dir
+D:/Downloads/ArkanoidGame-main/build/_deps/sdl-build/CMakeFiles/edit_cache.dir
+D:/Downloads/ArkanoidGame-main/build/_deps/sdl-build/CMakeFiles/rebuild_cache.dir
+D:/Downloads/ArkanoidGame-main/build/third_party/SDL3_ttf/CMakeFiles/SDL3_ttf-shared.dir
+D:/Downloads/ArkanoidGame-main/build/third_party/SDL3_ttf/CMakeFiles/edit_cache.dir
+D:/Downloads/ArkanoidGame-main/build/third_party/SDL3_ttf/CMakeFiles/rebuild_cache.dir
+D:/Downloads/ArkanoidGame-main/build/src/CMakeFiles/Arkanoid.dir
+D:/Downloads/ArkanoidGame-main/build/src/CMakeFiles/edit_cache.dir
+D:/Downloads/ArkanoidGame-main/build/src/CMakeFiles/rebuild_cache.dir

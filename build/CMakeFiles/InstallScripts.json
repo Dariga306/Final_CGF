@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Downloads/ArkanoidGame-main/build/cmake_install.cmake",
+		"D:/Downloads/ArkanoidGame-main/build/third_party/cmake_install.cmake",
+		"D:/Downloads/ArkanoidGame-main/build/_deps/sdl-build/cmake_install.cmake",
+		"D:/Downloads/ArkanoidGame-main/build/third_party/SDL3_ttf/cmake_install.cmake",
+		"D:/Downloads/ArkanoidGame-main/build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
